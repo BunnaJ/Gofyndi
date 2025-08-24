@@ -3,6 +3,16 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* website colors */
+  --color1: #2eb2a9;   
+  --color2: #d6f0ef; 
+  --color3: #ebf7f6;
+  --gray:#8e8e8e;
+  --black:#0f0f0f;
+  --white:#ffffff;
+   
+
 }
 
 @theme inline {
@@ -14,8 +24,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* --background: #0a0a0a; */
+    --foreground: #000000;
   }
 }
 
